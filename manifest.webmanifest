@@ -1,0 +1,16 @@
+{
+  "id": "./deutsch-heft-pwa-v1",
+  "name": "كراسة الألمانية",
+  "short_name": "Deutsch-Heft",
+  "description": "كراسة شخصية لتعلّم اللغة الألمانية",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef1f6",
+  "theme_color": "#1d3f8a",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
